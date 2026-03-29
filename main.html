@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <title>earlylony</title>
+    <link rel="icon" type="image/x-icon" href="images/template-letter-q.svg">
+    <link rel="stylesheet" href="main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Italianno&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Slab:ital,wght@0,100..700;1,100..700&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Josefin+Slab:ital,wght@0,100..700;1,100..700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+    <div class="frame">
+
+        <div class="scene">
+
+
+
+
+            <img src="images/cloud-1.png" class="cloud cloud-large">
+            <img src="images/cloud-1.png" class="cloud cloud-large2">
+            <img src="images/cloud-2.png" class="cloud cloud-small">
+            <img src="images/cloud-1.png" class="cloud cloud-large3">
+            <img src="images/cloud-1.png" class="cloud cloud-large4">
+
+
+            <h1 class="h1">Earl Y</h1>
+            <div class="text-type">
+                <h2 class="h2">reading novels</h2>
+            </div>
+
+
+
+
+            <div class="nav-box">
+
+                <button class="projects-button" onclick="openModal('projects')">Projects</button>
+                <button class="media-button" onclick="openModal('media')">Goals</button>
+                <button class="about-button" onclick="openModal('about')">About</button>
+
+            </div>
+
+            <!-- Music Player -->
+            <div class="music-player">
+                <audio id="myAudio">
+                    <source src="music/TWR.mp3" type="audio/mpeg">
+                </audio>
+                <button class="music-button" onclick="toggleMusic()">
+                    <img class="musicIcon" src="images/nosound.png" class="music-icon">
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Projects Modal -->
+    <div id="projectsModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal('projects')">&times;</span>
+            <div class="modal-frame">
+
+
+
+                <p>in progress/p>
+
+                <div class="Lyndon">
+
+
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Media Modal -->
+    <div id="mediaModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal('media')">&times;</span>
+            <div class="modal-frame">
+                
+                <p>Dont become depressed</p>
+                <p>Have fun</p>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- About Modal -->
+    <div id="aboutModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal('about')">&times;</span>
+            <div class="modal-frame">
+
+                <img src="images/Linkedin2.png" class="profile-img">
+
+                <p>
+                    Hey, please check out cubedbrick!
+                    - Earl
+
+                </p>
+
+            </div>
+        </div>
+    </div>
+
+
+
+    <script src="main.js"></script>
+
+
+
+
+</body>

@@ -1,0 +1,357 @@
+.h1{
+    font-family: 'Italianno';
+    font-size: 20vw;
+    text-align: center;
+    margin-top:5%;
+    color:#FBFBF2;
+    font-weight:400;
+    -webkit-font-smoothing: antialiased;
+    
+    text-shadow: 
+    -1px -1px 0 #000,
+    1px -1px 0 #000,
+    -1px 1px 0 #000,
+    1px 1px 0 #000,
+    -6px 4px 0 #3CA8E6;
+    
+    position: relative;
+    z-index: 10; 
+    margin-bottom:10px;
+}
+
+.h2{
+    font-family: 'Karla', sans-serif;
+    font-size: 2vw;
+    text-align: center;
+    color:#767661;
+    font-weight:300;
+    margin-top:-8.5%;
+    position:relative;
+    z-index: 10; 
+    animation:
+        typing 1.2s steps(13),
+        cursor 0.4s step-end 0s 5 alternate,  /* Blink 5 times */
+        removeCursor 0.1s 1.2s forwards;      /* Remove at 2.5s */
+       
+
+   
+    width: fit-content;           
+    margin-left: auto;            
+    margin-right: auto;        
+    overflow: hidden; 
+    border-right: .15em solid #767661;            
+    
+    white-space: nowrap;         
+
+
+}
+
+@keyframes cursor{
+    50%{ border-color:transparent}
+}
+
+@keyframes typing{
+    from{width:0;}
+    to {width:17%;}
+}
+
+@keyframes removeCursor {
+    to { border-color: transparent; }
+}
+
+
+.music-player {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    z-index: 2;
+}
+
+.music-button {
+    background-color:transparent;
+    border:none;
+    display:flex;
+    align-items: left;
+    justify-content: left;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    z-index: 2;
+    width:50px;
+    height:50px;
+    
+}
+
+.frame{
+    color:FBFBF2;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    overflow:hidden;
+}
+
+.scene {
+    position: relative;
+    width: 90vw;
+    height: 90vh;
+    background: linear-gradient(
+        to bottom,
+        #86CDF6 0%,
+        #86CDF6 80%,
+        #b9dd9d 80%,
+        #b9dd9d 100%
+    );
+    overflow: hidden;
+}
+
+.cloud {
+    position: absolute;
+    opacity: 0.95;
+}
+
+.cloud-large {
+    width: 500px;
+    top: 140px;
+    left: 5%;
+    z-index: 1;
+    opacity: 0.8;
+}
+
+.cloud-large2 {
+    width: 520px;
+    top: 160px;
+    left: 28%;
+    z-index: 2;
+    opacity: 0.9;
+}
+
+.cloud-large3 {
+    width: 480px;
+    top: 80px;
+    right: 8%;
+    z-index: 1;
+    opacity: 0.75;
+}
+
+.cloud-large4 {
+    width: 460px;
+    top: 20px;
+    left: 35%;
+    z-index: 1;
+    opacity: 0.7;
+}
+
+.cloud-small {
+    width: 320px;
+    top: 240px;
+    right: 15%;
+    z-index: 2;
+    opacity: 0.85;
+}
+
+.nav-box {
+    height:10vh;
+    width:50vw;
+    position: absolute;
+    z-index: 10000;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #FBFBF2;
+    padding-top:5vh;
+    padding-bottom: 5vh;
+    padding-left: 5vw;
+    padding-right: 5vw;
+    display: flex;
+    border-color: #6BB3DC;
+    border-style: solid;
+    justify-content: center;
+    gap: 5vw;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+@keyframes cloud-drift {
+    0%, 100% {
+        transform: translate(0, 0);
+    }
+    50% {
+        transform: translate(50px, -10px);
+    }
+}
+
+.cloud-large {
+    animation: cloud-drift 40s ease-in-out infinite;
+}
+
+.cloud-large3 {
+    animation: cloud-drift 45s ease-in-out infinite;
+    animation-delay: -10s;
+}
+
+.cloud-large2 {
+    animation: cloud-drift 30s ease-in-out infinite;
+}
+
+.cloud-large4 {
+    animation: cloud-drift 28s ease-in-out infinite;
+    animation-delay: -8s;
+}
+
+.cloud-small {
+    animation: cloud-drift 22s ease-in-out infinite;
+}
+
+.projects-button, .media-button, .about-button {
+    display:flex;
+    align-items: center;
+    height:10vh;
+    width:50vw;
+    justify-content: center;
+    background-color: #FBFBF2;
+    border-color: #6BB3DC;
+    font-family:'Josefin Slab';
+    border-style:solid;
+    color: #6BB3DC;
+    padding: 10px 20px;
+    font-size: 4vh;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.projects-button:hover, .media-button:hover, .about-button:hover {
+    background-color: #2A7AC1;
+    color: #FBFBF2;
+}
+
+/* Modal Styles */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 5vh;
+    pointer-events: none; 
+}
+
+.modal.active {
+    display: flex;
+}
+
+.modal.active .modal-content {
+    animation: zoomIn 0.3s ease-out;
+}
+
+.modal-frame{
+    display: flex;
+    
+   
+    flex-direction: column;
+    gap:10%;
+    
+}
+
+.modal-content {
+    position: relative;
+    width: 80vw;
+    height: 60vh;
+    background: #D9D9D9;
+    box-sizing: border-box;
+    border: 15px solid #FBFBF2; 
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+    overflow: auto;
+    pointer-events: auto;
+    font-family: 'JetBrains Mono';
+    font-size: 3vh;
+    align-items: flex-start;
+    padding: 3vh;
+
+}
+
+.close-btn {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    font-size: 40px;
+    color: #666;
+    cursor: pointer;
+    z-index: 10;
+    background: #FBFBF2;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 3px solid #6BB3DC;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    line-height: 1;
+    transition: all 0.3s ease;
+    font-weight: bold;
+    
+}
+
+.close-btn:hover {
+    background: #6BB3DC;
+    color: #FBFBF2;
+    transform: rotate(90deg);
+}
+
+@keyframes zoomIn {
+    from {
+        transform: scale(0);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.modal-nav-box {
+    display: none;
+}
+@keyframes zoomIn {
+    from {
+        transform: scale(0);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes zoomOut {
+    from {
+        transform: scale(1);
+        opacity: 1;
+    }
+    to {
+        transform: scale(0);
+        opacity: 0;
+    }
+}
+
+
+.profile-img {
+    width: 25%;
+    height: 25%;
+    display: block;
+    margin-bottom: 20px;
+    
+}
+
+.musicIcon {
+    max-width: 100%;
+    max-height:100%;
+    object-fit: contain;
+}
+
+
+
